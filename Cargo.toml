@@ -1,0 +1,9 @@
+[package]
+name = "calculator-adrianovcar"
+version = "0.1.0"
+edition = "2024"
+description = "A simple calculator application"
+license = "MIT"
+authors = ["Adriano Carrijo"]
+
+[dependencies]
